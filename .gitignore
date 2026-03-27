@@ -1,0 +1,9 @@
+build/
+.cache/
+compile_commands.json
+*.so
+*.dll
+*.dylib
+.vscode/
+.idea/
+.claude/
